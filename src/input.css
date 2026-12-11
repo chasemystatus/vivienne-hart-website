@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@theme {
+    --color-burgundy: #602638;
+    --color-champagne: #C7AA78;
+    --color-warm-ivory: #FBF6EC;
+    --color-soft-black: #262221;
+    --color-dusty-rose: #B98C8F;
+    --font-heading: "Cormorant Garamond", serif;
+    --font-body: "Source Sans 3", sans-serif;
+}
