@@ -33,12 +33,12 @@
             aria-controls="primary-navigation"
             aria-expanded="false"
             aria-label="Main menu"
-            class="flex justify-center items-center min-w-11 min-h-11 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 lg:hidden"
+            class="flex justify-center items-center min-w-11 min-h-11 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 lg:hidden group"
           >
             <span class="flex flex-col gap-1 items-end"
-              ><span class="w-6 h-0.5 bg-burgundy"></span
-              ><span class="w-4 h-0.5 bg-burgundy"></span
-              ><span class="w-6 h-0.5 bg-burgundy"></span
+              ><span class="w-6 h-0.5 bg-burgundy group-aria-expanded:rotate-45 group-aria-expanded:translate-y-1.5 motion-safe:transition-transform duration-200"></span
+              ><span class="w-4 h-0.5 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity duration-200"></span
+              ><span class="w-6 h-0.5 bg-burgundy group-aria-expanded:-rotate-45 group-aria-expanded:-translate-y-1.5 motion-safe:transition-transform duration-200"></span
             ></span>
           </button>
         </div>
