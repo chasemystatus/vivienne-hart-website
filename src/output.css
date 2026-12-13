@@ -12,6 +12,8 @@
     --container-7xl: 80rem;
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
     --text-5xl: 3rem;
     --text-5xl--line-height: 1;
     --font-weight-medium: 500;
@@ -470,6 +472,9 @@
     .lg\:hidden {
       display: none;
     }
+    .lg\:w-20 {
+      width: calc(var(--spacing) * 20);
+    }
     .lg\:flex-row {
       flex-direction: row;
     }
@@ -497,6 +502,18 @@
     }
     .lg\:pt-0 {
       padding-top: 0px;
+    }
+    .lg\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+  }
+  @media (width >= 80rem) {
+    .xl\:w-18 {
+      width: calc(var(--spacing) * 18);
+    }
+    .xl\:w-20 {
+      width: calc(var(--spacing) * 20);
     }
   }
 }
