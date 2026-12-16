@@ -1,11 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-    --color-burgundy: #602638;
-    --color-champagne: #C7AA78;
-    --color-warm-ivory: #FBF6EC;
-    --color-soft-black: #262221;
-    --color-dusty-rose: #B98C8F;
-    --font-heading: "Cormorant Garamond", serif;
-    --font-body: "Source Sans 3", sans-serif;
+  --color-burgundy: #602638;
+  --color-champagne: #c7aa78;
+  --color-warm-ivory: #fbf6ec;
+  --color-soft-black: #262221;
+  --color-dusty-rose: #b98c8f;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Source Sans 3", sans-serif;
+  --text-hero: clamp(3rem, calc(0.75rem + 4.7vw), 4.5rem);
+  --text-hero--line-height: 1.1;
 }

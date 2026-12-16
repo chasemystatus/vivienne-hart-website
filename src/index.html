@@ -119,22 +119,22 @@
       </div>
     </header>
     <main>
-      <section>
-        <div class="px-4 pb-4 pt-2.5 text-center">
-          <h1 class="text-burgundy font-heading text-5xl font-semibold mb-4">
+      <section class="grid grid-cols-1 md:grid-cols-2 md:items-center max-w-7xl mx-auto">
+        <div class="px-[clamp(1rem,calc(15.625vw-6.5rem),6rem)] pb-4 pt-2.5 text-center md:text-left">
+          <h1 class="text-burgundy font-heading text-hero font-semibold mb-4">
             Vivienne Hart
           </h1>
           <div class="text-soft-black">
-            <p class="text-lg font-semibold">
+            <p class="text-lg font-semibold lg:text-xl">
               Professional wedding and event vocalist
             </p>
-            <p class="text-sm">Surrey and South East England</p>
+            <p class="text-sm lg:text-base">Surrey and South East England</p>
             <div
               aria-hidden="true"
-              class="w-12 h-px bg-champagne mx-auto my-3.5"
+              class="w-12 h-px bg-champagne mx-auto my-3.5 md:mx-0"
             ></div>
-            <p class="text-base">Old Hollywood elegance. Timeless vocals.</p>
-            <p class="italic font-[550]">Music made personal.</p>
+            <p class="text-base lg:text-lg">Old Hollywood elegance. Timeless vocals.</p>
+            <p class="italic font-[550] lg:text-lg">Music made personal.</p>
             <audio
               id="hero-audio-native"
               src="audio/hero-sample.mp3"
@@ -144,7 +144,7 @@
             <button
               type="button"
               id="hero-audio-button"
-              class="flex items-center gap-2 mx-auto mt-4 mb-3 rounded-sm cursor-pointer group focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-3"
+              class="flex items-center gap-2 mx-auto mt-4 mb-3 rounded-sm cursor-pointer group focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-3 md:mx-0"
               hidden
             >
               <span
@@ -158,6 +158,7 @@
               >
               <span id="hero-audio-label">Listen</span>
             </button>
+            <p id="hero-audio-status" role="status" class="text-sm text-burgundy"></p>
             <a
               href="contact.html"
               class="inline-flex bg-burgundy text-warm-ivory font-semibold rounded-md h-11 px-4 items-center mt-2.5 cursor-pointer shadow-[0_4px_12px] shadow-burgundy/15 hover:shadow-[0_6px_16px] hover:shadow-burgundy/20 active:shadow-[0_1px_4px] active:shadow-burgundy/10 motion-safe:hover:-translate-y-px motion-safe:active:translate-y-px motion-safe:transition motion-safe:duration-150 focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
@@ -166,9 +167,9 @@
           </div>
         </div>
         <img
-          src="images/vivienne-portrait-hero.png"
+          src="images/vivienne-portrait-hero.webp"
           alt="Vivienne mid-song, singing into a vintage microphone."
-          class="w-full aspect-square object-cover"
+          class="w-full aspect-square object-cover md:rounded-l-xl xl:rounded-xl"
         />
       </section>
     </main>

@@ -47,29 +47,51 @@ const heroAudioButton = document.querySelector("#hero-audio-button");
 const heroAudioPlay = document.querySelector("#hero-audio-play");
 const heroAudioPause = document.querySelector("#hero-audio-pause");
 const heroAudioLabel = document.querySelector("#hero-audio-label");
+const heroAudioStatus = document.querySelector("#hero-audio-status");
 
-function resetAudioButton() {
+if (
+  heroAudio &&
+  heroAudioButton &&
+  heroAudioPlay &&
+  heroAudioPause &&
+  heroAudioLabel &&
+  heroAudioStatus
+) {
+  function resetAudioButton() {
     heroAudioPlay.classList.replace("opacity-0", "opacity-100");
     heroAudioPause.classList.replace("opacity-100", "opacity-0");
     heroAudioLabel.textContent = "Listen";
-}
+  }
 
-heroAudioButton.addEventListener("click", function () {
+  heroAudioButton.addEventListener("click", function () {
     if (heroAudio.paused) {
-        heroAudio.play();
-    } else {
-        heroAudio.pause();
-    }
-});
+      heroAudio.play().catch(function (error) {
+        if (error.name === "AbortError") {
+          return;
+        }
 
-heroAudio.addEventListener("play", function () {
+        console.error(error);
+        resetAudioButton();
+        heroAudioStatus.textContent = "Unable to play audio. Please try again."
+      });
+    } else {
+      heroAudio.pause();
+    }
+  });
+
+  heroAudio.addEventListener("play", function () {
     heroAudioPlay.classList.replace("opacity-100", "opacity-0");
     heroAudioPause.classList.replace("opacity-0", "opacity-100");
     heroAudioLabel.textContent = "Pause";
-});
+  });
 
-heroAudio.addEventListener("pause", resetAudioButton);
-heroAudio.addEventListener("ended", resetAudioButton);
+  heroAudio.addEventListener("pause", resetAudioButton);
+  heroAudio.addEventListener("ended", resetAudioButton);
 
-heroAudioButton.hidden = false;
-heroAudio.controls = false;
+  heroAudio.addEventListener("playing", function () {
+    heroAudioStatus.textContent = "";
+  });
+
+  heroAudioButton.hidden = false;
+  heroAudio.controls = false;
+}
