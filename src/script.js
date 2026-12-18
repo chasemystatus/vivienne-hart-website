@@ -72,7 +72,7 @@ if (
 
         console.error(error);
         resetAudioButton();
-        heroAudioStatus.textContent = "Unable to play audio. Please try again."
+        heroAudioStatus.textContent = "Unable to play audio. Please try again.";
       });
     } else {
       heroAudio.pause();
@@ -94,4 +94,19 @@ if (
 
   heroAudioButton.hidden = false;
   heroAudio.controls = false;
+}
+
+//Prevent simultaneous audio and video playback
+
+const mainPerformanceVideo = document.querySelector(
+  "#vivienne-performance-video",
+);
+
+if (heroAudio && mainPerformanceVideo) {
+  heroAudio.addEventListener("play", () => {
+    mainPerformanceVideo.pause();
+  });
+  mainPerformanceVideo.addEventListener("play", () => {
+    heroAudio.pause();
+  });
 }
