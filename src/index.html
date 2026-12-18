@@ -233,7 +233,7 @@
               href="my-story.html"
               class="group inline-block mt-4 text-burgundy font-semibold rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
               ><span
-                class="underline underline-offset-2 group-hover:decoration-2"
+                class="underline decoration-1 underline-offset-2 group-hover:decoration-2 motion-safe:transition-[text-decoration-thickness] motion-safe:duration-150"
                 >Discover her story</span
               >
               →</a
@@ -300,6 +300,49 @@
               >Explore weddings and events →</a
             >
           </div>
+        </div>
+      </section>
+
+      <section class="py-8 md:py-12 text-soft-black text-lg">
+        <div class="text-center leading-relaxed">
+          <div
+            aria-hidden="true"
+            class="flex items-center gap-2 max-w-xs mx-auto mb-6 text-burgundy"
+          >
+            <span class="flex-1 h-px bg-current"></span>
+            <span class="w-2 h-2 shrink-0 bg-current rotate-45"></span>
+            <span class="flex-1 h-px bg-current"></span>
+          </div>
+          <h2 class="text-section-heading font-heading text-burgundy font-semibold mb-8">Listen & Watch</h2>
+          <video
+            controls
+            poster="images/vivienne-performance-poster.webp"
+            preload="none"
+            playsinline
+            width="1280"
+            height="720"
+            class="aspect-video max-w-200 w-full h-auto mx-auto rounded-xl"
+          >
+            <source
+              src="video/vivienne-performance-preview.mp4"
+              type="video/mp4"
+            />
+            Your browser doesn't support HTML video.
+          </video>
+          <p class="mt-7"> 
+            Every song has a story. Hear how Vivienne brings hers to life
+            through rich, soulful vocals and beautifully understated
+            arrangements.
+          </p>
+          <a
+              href="listen-watch.html"
+              class="group inline-block mt-4 text-burgundy font-semibold rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
+              ><span
+                class="underline decoration-1 underline-offset-2 group-hover:decoration-2 motion-safe:transition-[text-decoration-thickness] motion-safe:duration-150"
+                >Explore more performances</span
+              >
+              →</a
+            >
         </div>
       </section>
     </main>
