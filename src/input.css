@@ -13,3 +13,27 @@
   --text-section-heading: clamp(2.25rem, calc(2rem + 1.25vw), 3rem);
   --text-section-heading--line-height: 1.15;
 }
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex bg-burgundy text-warm-ivory font-semibold rounded-md h-11 px-4 items-center  shadow-[0_4px_12px] shadow-burgundy/15 hover:shadow-[0_6px_16px] hover:shadow-burgundy/20 active:shadow-[0_1px_4px] active:shadow-burgundy/10 motion-safe:hover:-translate-y-px motion-safe:active:translate-y-px motion-safe:transition motion-safe:duration-150 focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-block px-3 sm:px-6 py-3 text-lg font-medium text-champagne border-champagne border hover:bg-champagne/10 hover:text-warm-ivory rounded-md motion-safe:hover:-translate-y-px active:bg-champagne/20 motion-safe:active:translate-y-px motion-safe:transition motion-safe:duration-150 focus-visible:outline-warm-ivory focus-visible:outline-2 focus-visible:outline-offset-2;
+  }
+
+  .link-text {
+    @apply inline-block text-burgundy font-semibold rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2;
+
+    & > span {
+      @apply underline decoration-1 underline-offset-2 motion-safe:transition-[text-decoration-thickness] motion-safe:duration-100;
+    }
+
+    @variant hover {
+      & > span {
+        @apply decoration-2;
+      }
+    }
+  }
+}
