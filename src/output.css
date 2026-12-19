@@ -1136,6 +1136,13 @@
       --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-warm-ivory) 10%, transparent) var(--tw-shadow-alpha), transparent);
     }
   }
+  .aria-\[current\=page\]\:font-semibold[aria-current="page"] {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .aria-\[current\=page\]\:underline[aria-current="page"] {
+    text-decoration-line: underline;
+  }
   @media (prefers-reduced-motion: no-preference) {
     .motion-safe\:transition {
       transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
