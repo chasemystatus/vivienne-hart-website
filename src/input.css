@@ -36,4 +36,8 @@
       }
     }
   }
+
+  .nav-link {
+    @apply block rounded-sm hover:underline focus-visible:underline focus-visible:outline-2 focus-visible:outline-offset-2 aria-[current=page]:font-semibold aria-[current=page]:underline;
+  }
 }
