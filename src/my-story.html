@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Source+Sans+3:ital,wght@0,400..700;1,400..700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="favicons/favicon.ico" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="favicons/favicon-16x16.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="favicons/favicon-32x32.png"
+    />
+    <link href="./output.css" rel="stylesheet" />
+    <title>My Story | Vivienne Hart</title>
+  </head>
+
+  <body class="min-h-dvh flex flex-col bg-warm-ivory font-body text-soft-black">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only bg-burgundy text-warm-ivory rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 focus:absolute focus:top-3 focus:left-3 focus:px-4! focus:py-2! focus:z-50"
+      >Skip to main content</a
+    >
+    <header>
+      <div
+        class="px-4 py-3 lg:flex lg:gap-6 lg:justify-between lg:items-center max-w-7xl mx-auto"
+      >
+        <div class="flex justify-between items-center">
+          <a
+            href="index.html"
+            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
+          >
+            <img
+              src="images/vivienne-hart-logo.png"
+              alt=""
+              width="480"
+              height="480"
+              class="w-18 lg:w-22"
+            /><span
+              class="font-heading font-semibold text-burgundy text-2xl sm:text-3xl lg:text-4xl"
+              >Vivienne Hart</span
+            >
+          </a>
+          <button
+            type="button"
+            id="menu-toggle"
+            aria-controls="primary-navigation"
+            aria-expanded="false"
+            aria-label="Main menu"
+            class="flex justify-center items-center min-w-11 min-h-11 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 lg:hidden group"
+            hidden
+          >
+            <span class="flex flex-col gap-1 items-end"
+              ><span
+                class="w-6 h-0.5 bg-burgundy group-aria-expanded:rotate-45 group-aria-expanded:translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+              ></span
+              ><span
+                class="w-4 h-0.5 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
+              ></span
+              ><span
+                class="w-6 h-0.5 bg-burgundy group-aria-expanded:-rotate-45 group-aria-expanded:-translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+              ></span
+            ></span>
+          </button>
+        </div>
+
+        <nav
+          id="primary-navigation"
+          aria-label="Primary navigation"
+          class="mt-6 pt-4 border-t-2 lg:block lg:mt-0 lg:pt-0 lg:border-t-0 lg:relative lg:top-1 border-champagne"
+        >
+          <ul
+            class="flex flex-col lg:flex-row lg:gap-4 lg:items-center text-burgundy text-center"
+          >
+            <li>
+              <a
+                href="index.html"
+                class="nav-link py-3 focus-visible:outline-burgundy"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="my-story.html"
+                aria-current="page"
+                class="nav-link py-3 focus-visible:outline-burgundy"
+                >My Story</a
+              >
+            </li>
+            <li>
+              <a
+                href="weddings-events.html"
+                class="nav-link py-3 focus-visible:outline-burgundy"
+                >Weddings & Events</a
+              >
+            </li>
+            <li>
+              <a
+                href="listen-watch.html"
+                class="nav-link py-3 focus-visible:outline-burgundy"
+                >Listen & Watch</a
+              >
+            </li>
+            <li>
+              <a
+                href="gallery.html"
+                class="nav-link py-3 focus-visible:outline-burgundy"
+                >Gallery</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="nav-link py-3 lg:py-2 lg:px-4 bg-burgundy text-warm-ivory font-medium focus-visible:outline-burgundy"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="grow">
+      <h1 class="p-4 text-hero font-heading text-burgundy font-semibold">My Story</h1>
+    </main>
+
+    <footer>
+      <div class="py-8 md:pt-12 md:pb-6 bg-soft-black text-warm-ivory">
+        <div
+          class="grid grid-cols-1 gap-4 md:grid-cols-3 text-center md:text-left lg:grid-cols-[2fr_1fr_2fr] max-w-7xl mx-auto px-4 md:px-8 md:items-center"
+        >
+          <div>
+            <a
+              href="index.html"
+              class="flex items-center justify-center md:justify-start gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-champagne focus-visible:outline-offset-2"
+            >
+              <span
+                aria-hidden="true"
+                class="block w-16 lg:w-20 aspect-square shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat"
+              ></span>
+              <span
+                class="font-heading font-semibold text-champagne text-2xl lg:text-3xl"
+                >Vivienne Hart</span
+              >
+            </a>
+          </div>
+
+          <nav aria-label="Footer navigation" class="text-center">
+            <h2 class="text-champagne font-semibold">Explore</h2>
+            <ul>
+              <li>
+                <a
+                  href="index.html"
+                  class="nav-link py-1 focus-visible:outline-champagne"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="my-story.html"
+                  aria-current="page"
+                  class="nav-link py-1 focus-visible:outline-champagne"
+                  >My Story</a
+                >
+              </li>
+              <li>
+                <a
+                  href="weddings-events.html"
+                  class="nav-link py-1 focus-visible:outline-champagne"
+                  >Weddings & Events</a
+                >
+              </li>
+              <li>
+                <a
+                  href="listen-watch.html"
+                  class="nav-link py-1 focus-visible:outline-champagne"
+                  >Listen & Watch</a
+                >
+              </li>
+              <li>
+                <a
+                  href="gallery.html"
+                  class="nav-link py-1 focus-visible:outline-champagne"
+                  >Gallery</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="nav-link py-1 focus-visible:outline-champagne"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <div class="md:text-right">
+            <p class="mt-3 text-champagne">
+              Professional wedding & event vocalist
+            </p>
+            <p>Surrey & South East England</p>
+          </div>
+        </div>
+        <div class="text-center mt-8 text-xs border-t border-champagne/30">
+          <p class="mt-6">
+            © 2026
+            <span class="font-heading text-champagne text-sm"
+              >Vivienne Hart</span
+            >
+          </p>
+          <p class="pt-4 px-4">
+            Fictional website created for portfolio demonstration purposes.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
