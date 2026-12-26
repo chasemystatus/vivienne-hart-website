@@ -132,7 +132,39 @@
     </header>
 
     <main id="main-content" tabindex="-1" class="grow">
-      <h1 class="p-4 text-hero font-heading text-burgundy font-semibold">My Story</h1>
+        <section class="relative">
+            <picture>
+                <source
+                media="(min-width: 48rem)"
+                srcset="images/vivienne-story-desktop.webp"
+                width="1942"
+                height="809"
+                />
+                <img
+                src="images/vivienne-story-mobile.webp"
+                alt="Vivienne smiling at the camera, seated on a bench in an English country garden."
+                width="648"
+                height="809"
+                class="block w-full h-auto"
+                />
+            </picture>
+            <div
+    aria-hidden="true"
+    class="absolute inset-x-0 bottom-0 top-1/2 bg-linear-to-t from-black/80 to-transparent md:hidden"
+></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-end gap-3 p-6 text-warm-ivory md:justify-center md:right-1/2 text-center">
+      <h1 class="text-hero font-heading font-semibold md:text-[clamp(3.5rem,8vw,10rem)] md:font-normal">My Story</h1>
+      <div
+          aria-hidden="true"
+          class="flex items-center gap-2 w-32 md:w-50 text-champagne"
+        >
+          <span class="flex-1 h-px bg-current"></span>
+          <span class="w-2 h-2 shrink-0 bg-current rotate-45 md:bg-current/0 md:border-solid md:border-2"></span>
+          <span class="flex-1 h-px bg-current"></span>
+        </div>
+        <p class="text-lg tracking-wide md:text-[clamp(1.25rem,calc(1rem+0.52vw),1.5rem)]">Behind the microphone</p>
+        </div>
+      </section>
     </main>
 
     <footer>
