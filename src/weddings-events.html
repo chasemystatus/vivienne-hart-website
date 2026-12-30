@@ -26,20 +26,20 @@
     <title>Weddings & Events | Vivienne Hart</title>
   </head>
 
-  <body class="min-h-dvh flex flex-col bg-warm-ivory font-body text-soft-black">
+  <body class="flex min-h-dvh flex-col bg-warm-ivory font-body text-soft-black">
     <a
       href="#main-content"
-      class="sr-only focus:not-sr-only bg-burgundy text-warm-ivory rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 focus:absolute focus:top-3 focus:left-3 focus:px-4! focus:py-2! focus:z-50"
+      class="sr-only rounded-sm bg-burgundy text-warm-ivory focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:px-4! focus:py-2! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
       >Skip to main content</a
     >
     <header>
       <div
-        class="px-4 py-3 lg:flex lg:gap-6 lg:justify-between lg:items-center max-w-7xl mx-auto"
+        class="mx-auto max-w-7xl px-4 py-3 lg:flex lg:items-center lg:justify-between lg:gap-6"
       >
-        <div class="flex justify-between items-center">
+        <div class="flex items-center justify-between">
           <a
             href="index.html"
-            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
+            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
           >
             <img
               src="images/vivienne-hart-logo.png"
@@ -48,7 +48,7 @@
               height="480"
               class="w-18 lg:w-22"
             /><span
-              class="font-heading font-semibold text-burgundy text-2xl sm:text-3xl lg:text-4xl"
+              class="font-heading text-2xl font-semibold text-burgundy sm:text-3xl lg:text-4xl"
               >Vivienne Hart</span
             >
           </a>
@@ -58,18 +58,18 @@
             aria-controls="primary-navigation"
             aria-expanded="false"
             aria-label="Main menu"
-            class="flex justify-center items-center min-w-11 min-h-11 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 lg:hidden group"
+            class="group flex min-h-11 min-w-11 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy lg:hidden"
             hidden
           >
-            <span class="flex flex-col gap-1 items-end"
+            <span class="flex flex-col items-end gap-1"
               ><span
-                class="w-6 h-0.5 bg-burgundy group-aria-expanded:rotate-45 group-aria-expanded:translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+                class="h-0.5 w-6 bg-burgundy group-aria-expanded:translate-y-1.5 group-aria-expanded:rotate-45 motion-safe:transition-transform motion-safe:duration-200"
               ></span
               ><span
-                class="w-4 h-0.5 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
+                class="h-0.5 w-4 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
               ></span
               ><span
-                class="w-6 h-0.5 bg-burgundy group-aria-expanded:-rotate-45 group-aria-expanded:-translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+                class="h-0.5 w-6 bg-burgundy group-aria-expanded:-translate-y-1.5 group-aria-expanded:-rotate-45 motion-safe:transition-transform motion-safe:duration-200"
               ></span
             ></span>
           </button>
@@ -78,10 +78,10 @@
         <nav
           id="primary-navigation"
           aria-label="Primary navigation"
-          class="mt-6 pt-4 border-t-2 lg:block lg:mt-0 lg:pt-0 lg:border-t-0 lg:relative lg:top-1 border-champagne"
+          class="mt-6 border-t-2 border-champagne pt-4 lg:relative lg:top-1 lg:mt-0 lg:block lg:border-t-0 lg:pt-0"
         >
           <ul
-            class="flex flex-col lg:flex-row lg:gap-4 lg:items-center text-burgundy text-center"
+            class="flex flex-col text-center text-burgundy lg:flex-row lg:items-center lg:gap-4"
           >
             <li>
               <a
@@ -122,7 +122,7 @@
             <li>
               <a
                 href="contact.html"
-                class="nav-link py-3 lg:py-2 lg:px-4 bg-burgundy text-warm-ivory font-medium focus-visible:outline-burgundy"
+                class="nav-link bg-burgundy py-3 font-medium text-warm-ivory focus-visible:outline-burgundy lg:px-4 lg:py-2"
                 >Contact</a
               >
             </li>
@@ -131,35 +131,230 @@
       </div>
     </header>
 
-    <main id="main-content" tabindex="-1" class="grow">
-      <h1 class="p-4 text-hero font-heading text-burgundy font-semibold">
-        Weddings & Events
-      </h1>
+    <main id="main-content" tabindex="-1" class="grow font-body">
+      <section
+        class="grid grid-cols-1 items-center gap-4 text-center md:grid-cols-2 md:text-left"
+      >
+        <div class="m-4 md:m-6">
+          <h1
+            class="mb-4 font-heading text-hero font-semibold text-burgundy lg:mb-6"
+          >
+            Weddings & Events
+          </h1>
+          <p>
+            Vivienne Hart brings soulful classics and a touch of Old Hollywood
+            glamour to weddings, private celebrations and corporate events
+            across Surrey and South East England.
+          </p>
+          <a href="contact.html" class="btn-primary mt-6 lg:mt-8"
+            >Enquire about your date</a
+          >
+        </div>
+        <img
+          src="images/vivienne-weddings-events-hero.webp"
+          alt="Vivienne mid-song, singing into a vintage microphone at a drinks reception."
+          width="1200"
+          height="900"
+          class="aspect-4/3 w-full object-cover md:aspect-square md:rounded-l-xl xl:rounded-xl"
+        />
+      </section>
+
+      <div
+        aria-hidden="true"
+        class="mx-auto mt-12 mb-8 flex w-32 items-center gap-2 text-champagne md:w-50"
+      >
+        <span class="h-px flex-1 bg-current"></span>
+        <span
+          class="h-2 w-2 shrink-0 rotate-45 border-2 border-solid bg-current/0"
+        ></span>
+        <span class="h-px flex-1 bg-current"></span>
+      </div>
+
+      <section class="mx-auto px-4 text-center md:px-8">
+        <div class="mx-auto max-w-3xl">
+          <h2
+            class="mb-4 font-heading text-section-heading font-semibold text-burgundy"
+          >
+            Weddings
+          </h2>
+          <p>
+            Live music can set the tone as you walk down the aisle, ease guests
+            into the celebrations and give a familiar song a new sound for your
+            first dance.
+          </p>
+          <p>
+            You can book any of these moments individually on selected dates
+            from October to April. Each individual booking includes one song of
+            your choice for Vivienne to learn.
+          </p>
+        </div>
+
+        <div class="mx-auto my-6 max-w-3xl lg:max-w-6xl">
+          <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div
+              class="flex flex-col rounded-md border-2 border-champagne bg-white p-4 text-center"
+            >
+              <h3
+                class="mb-4 font-heading text-3xl font-semibold text-burgundy"
+              >
+                Ceremony
+              </h3>
+              <p>
+                Walk down the aisle to a song you’ve chosen together, or let
+                live music fill the quiet while you sign the register. Vivienne
+                can sing at either moment or at both.
+              </p>
+              <p class="mt-4 text-lg lg:mt-auto lg:pt-4">
+                From <span class="font-semibold text-burgundy">£450</span>
+              </p>
+            </div>
+
+            <div
+              class="flex flex-col rounded-md border-2 border-champagne bg-white p-4 text-center"
+            >
+              <h3
+                class="mb-4 font-heading text-3xl font-semibold text-burgundy"
+              >
+                Drinks Reception
+              </h3>
+              <p>
+                A set of soulful classics and familiar favourites as drinks are
+                poured and guests catch up. Vivienne’s vocals sit comfortably
+                alongside conversation as the celebrations get under way.
+              </p>
+              <p class="mt-4 text-lg lg:mt-auto lg:pt-4">
+                From <span class="font-semibold text-burgundy">£425</span>
+              </p>
+            </div>
+
+            <div
+              class="flex flex-col rounded-md border-2 border-champagne bg-white p-4 text-center"
+            >
+              <h3
+                class="mb-4 font-heading text-3xl font-semibold text-burgundy"
+              >
+                First Dance
+              </h3>
+              <p>
+                Hear your first-dance song sung live. Whether it’s a favourite
+                you’ve shared for years or a song you’ve chosen for the day,
+                Vivienne can make it part of your first dance together.
+              </p>
+              <p class="mt-4 text-lg lg:mt-auto lg:pt-4">
+                From <span class="font-semibold text-burgundy">£300</span>
+              </p>
+            </div>
+
+            <div
+              class="flex flex-col rounded-md border-2 border-champagne bg-burgundy p-4 text-warm-ivory lg:col-span-full"
+            >
+              <h3 class="font-heading text-3xl font-semibold text-balance">
+                Wedding Day Package
+              </h3>
+              <p class="py-4 font-semibold">
+                Ceremony · Drinks Reception · First Dance
+              </p>
+              <div class="mx-auto max-w-lg">
+                <p>
+                  Before the wedding, Vivienne will sit down with you to hear
+                  about your plans and the songs that mean something to you
+                  both. You might already know exactly what you want to walk
+                  down the aisle to, or you might still be choosing. Either way,
+                  you can talk through what you’d love to hear and when.
+                  Vivienne prefers to meet in person where distance allows, or
+                  you can have a chat over video if you’re further afield.
+                </p>
+                <p class="my-4">
+                  The package includes live music for your ceremony, drinks
+                  reception and first dance. Vivienne can learn up to three
+                  songs especially for you. If there’s another one you’d love
+                  her to sing, mention it when you enquire.
+                </p>
+              </div>
+              <p>Available year-round.</p>
+              <p class="mt-4 text-lg">
+                From <span class="font-semibold text-white">£850</span>
+              </p>
+            </div>
+          </div>
+
+          <div
+            aria-hidden="true"
+            class="mx-auto mt-8 flex max-w-40 items-center gap-2 text-dusty-rose md:max-w-xs"
+          >
+            <span class="h-px flex-1 bg-current"></span>
+            <span class="h-2 w-2 shrink-0 rotate-45 bg-current"></span>
+            <span class="h-px flex-1 bg-current"></span>
+          </div>
+
+          <div
+            class="relative mt-6 grid grid-cols-1 gap-4 md:mt-6 md:grid-cols-2 md:gap-8"
+          >
+            <div>
+              <h3 class="font-heading text-3xl font-semibold text-burgundy">
+                Evening Performances
+              </h3>
+              <p class="p-3">
+                Already booked a band for the evening? Vivienne can join them
+                for a guest set if the band is happy to work with her. Tell her
+                who you’re booking when you enquire, and she can talk through
+                the songs and timings with them.
+              </p>
+            </div>
+
+            <div
+              aria-hidden="true"
+              class="mx-auto flex w-24 items-center gap-2 text-dusty-rose md:hidden"
+            >
+              <span class="h-px flex-1 bg-current"></span>
+              <span class="h-2 w-2 shrink-0 rotate-45 bg-current"></span>
+              <span class="h-px flex-1 bg-current"></span>
+            </div>
+            <span
+              aria-hidden="true"
+              class="absolute inset-y-2 left-1/2 hidden w-px -translate-x-1/2 bg-dusty-rose md:block"
+            ></span>
+
+            <div>
+              <h3 class="font-heading text-3xl font-semibold text-burgundy">
+                Destination Weddings
+              </h3>
+              <p class="p-3">
+                Getting married further afield? Vivienne welcomes enquiries for
+                weddings elsewhere in the UK and overseas. Share your date,
+                where you’re getting married and when you’d love to have live
+                music. Vivienne can then talk through what’s possible and put
+                together a quote for your plans.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
-      <div class="py-8 md:pt-12 md:pb-6 bg-soft-black text-warm-ivory">
+      <div class="bg-soft-black py-8 text-warm-ivory md:pt-12 md:pb-6">
         <div
-          class="grid grid-cols-1 gap-4 md:grid-cols-3 text-center md:text-left lg:grid-cols-[2fr_1fr_2fr] max-w-7xl mx-auto px-4 md:px-8 md:items-center"
+          class="mx-auto grid max-w-7xl grid-cols-1 gap-4 px-4 text-center md:grid-cols-3 md:items-center md:px-8 md:text-left lg:grid-cols-[2fr_1fr_2fr]"
         >
           <div>
             <a
               href="index.html"
-              class="flex items-center justify-center md:justify-start gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-champagne focus-visible:outline-offset-2"
+              class="flex items-center justify-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne md:justify-start"
             >
               <span
                 aria-hidden="true"
-                class="block w-16 lg:w-20 aspect-square shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat"
+                class="block aspect-square w-16 shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat lg:w-20"
               ></span>
               <span
-                class="font-heading font-semibold text-champagne text-2xl lg:text-3xl"
+                class="font-heading text-2xl font-semibold text-champagne lg:text-3xl"
                 >Vivienne Hart</span
               >
             </a>
           </div>
 
           <nav aria-label="Footer navigation" class="text-center">
-            <h2 class="text-champagne font-semibold">Explore</h2>
+            <h2 class="font-semibold text-champagne">Explore</h2>
             <ul>
               <li>
                 <a
@@ -214,14 +409,14 @@
             <p>Surrey & South East England</p>
           </div>
         </div>
-        <div class="text-center mt-8 text-xs border-t border-champagne/30">
+        <div class="mt-8 border-t border-champagne/30 text-center text-xs">
           <p class="mt-6">
             © 2026
-            <span class="font-heading text-champagne text-sm"
+            <span class="font-heading text-sm text-champagne"
               >Vivienne Hart</span
             >
           </p>
-          <p class="pt-4 px-4">
+          <p class="px-4 pt-4">
             Fictional website created for portfolio demonstration purposes.
           </p>
         </div>
