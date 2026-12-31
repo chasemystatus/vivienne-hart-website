@@ -26,20 +26,20 @@
     <title>My Story | Vivienne Hart</title>
   </head>
 
-  <body class="min-h-dvh flex flex-col bg-warm-ivory font-body text-soft-black">
+  <body class="flex min-h-dvh flex-col bg-warm-ivory font-body text-soft-black">
     <a
       href="#main-content"
-      class="sr-only focus:not-sr-only bg-burgundy text-warm-ivory rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 focus:absolute focus:top-3 focus:left-3 focus:px-4! focus:py-2! focus:z-50"
+      class="sr-only rounded-sm bg-burgundy text-warm-ivory focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:px-4! focus:py-2! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
       >Skip to main content</a
     >
     <header>
       <div
-        class="px-4 py-3 lg:flex lg:gap-6 lg:justify-between lg:items-center max-w-7xl mx-auto"
+        class="mx-auto max-w-7xl px-4 py-3 lg:flex lg:items-center lg:justify-between lg:gap-6"
       >
-        <div class="flex justify-between items-center">
+        <div class="flex items-center justify-between">
           <a
             href="index.html"
-            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
+            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
           >
             <img
               src="images/vivienne-hart-logo.png"
@@ -48,7 +48,7 @@
               height="480"
               class="w-18 lg:w-22"
             /><span
-              class="font-heading font-semibold text-burgundy text-2xl sm:text-3xl lg:text-4xl"
+              class="font-heading text-2xl font-semibold text-burgundy sm:text-3xl lg:text-4xl"
               >Vivienne Hart</span
             >
           </a>
@@ -58,18 +58,18 @@
             aria-controls="primary-navigation"
             aria-expanded="false"
             aria-label="Main menu"
-            class="flex justify-center items-center min-w-11 min-h-11 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 lg:hidden group"
+            class="group flex min-h-11 min-w-11 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy lg:hidden"
             hidden
           >
-            <span class="flex flex-col gap-1 items-end"
+            <span class="flex flex-col items-end gap-1"
               ><span
-                class="w-6 h-0.5 bg-burgundy group-aria-expanded:rotate-45 group-aria-expanded:translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+                class="h-0.5 w-6 bg-burgundy group-aria-expanded:translate-y-1.5 group-aria-expanded:rotate-45 motion-safe:transition-transform motion-safe:duration-200"
               ></span
               ><span
-                class="w-4 h-0.5 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
+                class="h-0.5 w-4 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
               ></span
               ><span
-                class="w-6 h-0.5 bg-burgundy group-aria-expanded:-rotate-45 group-aria-expanded:-translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+                class="h-0.5 w-6 bg-burgundy group-aria-expanded:-translate-y-1.5 group-aria-expanded:-rotate-45 motion-safe:transition-transform motion-safe:duration-200"
               ></span
             ></span>
           </button>
@@ -78,10 +78,10 @@
         <nav
           id="primary-navigation"
           aria-label="Primary navigation"
-          class="mt-6 pt-4 border-t-2 lg:block lg:mt-0 lg:pt-0 lg:border-t-0 lg:relative lg:top-1 border-champagne"
+          class="mt-6 border-t-2 border-champagne pt-4 lg:relative lg:top-1 lg:mt-0 lg:block lg:border-t-0 lg:pt-0"
         >
           <ul
-            class="flex flex-col lg:flex-row lg:gap-4 lg:items-center text-burgundy text-center"
+            class="flex flex-col text-center text-burgundy lg:flex-row lg:items-center lg:gap-4"
           >
             <li>
               <a
@@ -122,7 +122,7 @@
             <li>
               <a
                 href="contact.html"
-                class="nav-link py-3 lg:py-2 lg:px-4 bg-burgundy text-warm-ivory font-medium focus-visible:outline-burgundy"
+                class="nav-link bg-burgundy py-3 font-medium text-warm-ivory focus-visible:outline-burgundy lg:px-4 lg:py-2"
                 >Contact</a
               >
             </li>
@@ -145,30 +145,30 @@
             alt="Vivienne smiling at the camera, seated on a bench in an English country garden."
             width="648"
             height="809"
-            class="block w-full h-auto"
+            class="block h-auto w-full"
           />
         </picture>
         <div
           aria-hidden="true"
-          class="absolute inset-x-0 bottom-0 top-1/2 bg-linear-to-t from-black/80 to-transparent md:hidden"
+          class="absolute inset-x-0 top-1/2 bottom-0 bg-linear-to-t from-black/80 to-transparent md:hidden"
         ></div>
         <div
-          class="absolute inset-0 flex flex-col items-center justify-end gap-3 p-6 text-warm-ivory md:justify-center md:right-1/2 text-center"
+          class="absolute inset-0 flex flex-col items-center justify-end gap-3 p-6 text-center text-warm-ivory md:right-1/2 md:justify-center"
         >
           <h1
-            class="text-[clamp(3.5rem,8vw,4.5rem)] font-heading font-semibold md:text-[clamp(3.5rem,8vw,10rem)] md:font-normal"
+            class="font-heading text-[clamp(3.5rem,8vw,4.5rem)] font-semibold md:text-[clamp(3.5rem,8vw,10rem)] md:font-normal"
           >
             My Story
           </h1>
           <div
             aria-hidden="true"
-            class="flex items-center gap-2 w-32 md:w-50 text-champagne"
+            class="flex w-32 items-center gap-2 text-champagne md:w-50"
           >
-            <span class="flex-1 h-px bg-current"></span>
+            <span class="h-px flex-1 bg-current"></span>
             <span
-              class="w-2 h-2 shrink-0 bg-current rotate-45 md:bg-current/0 md:border-solid md:border-2"
+              class="h-2 w-2 shrink-0 rotate-45 bg-current md:border-2 md:border-solid md:bg-current/0"
             ></span>
-            <span class="flex-1 h-px bg-current"></span>
+            <span class="h-px flex-1 bg-current"></span>
           </div>
           <p
             class="text-lg tracking-wide md:text-[clamp(1.25rem,calc(1rem+0.52vw),1.5rem)]"
@@ -178,24 +178,26 @@
         </div>
       </section>
 
-      <section class="py-8 px-4 md:px-8 bg-warm-ivory relative xl:py-12">
+      <section class="relative bg-warm-ivory px-4 py-8 md:px-8 xl:py-12">
         <img
           src="images/vivienne-story-piano-keys.webp"
           alt=""
           width="640"
           height="360"
-          class="absolute h-auto w-[clamp(20rem,57.6923vw-16.9231rem,35rem)] right-0 bottom-0 mask-[linear-gradient(to_bottom_right,transparent_25%,black_100%)]"
+          class="absolute right-0 bottom-0 h-auto w-[clamp(20rem,57.6923vw-16.9231rem,35rem)] mask-[linear-gradient(to_bottom_right,transparent_25%,black_100%)]"
         />
-        <div class="max-w-3xl mx-auto relative z-10">
+        <div class="relative z-10 mx-auto max-w-3xl">
           <h2
-            class="mb-8 text-center text-section-heading font-heading font-semibold text-burgundy xl:mb-12"
+            class="mb-8 text-center font-heading text-section-heading font-semibold text-burgundy xl:mb-12"
           >
             It started at someone else’s first dance
           </h2>
           <div
-            class="mx-auto grid grid-cols-1 gap-5 md:items-center md:grid-cols-[16rem_1fr]"
+            class="mx-auto grid grid-cols-1 gap-5 md:grid-cols-[16rem_1fr] md:items-center"
           >
-            <div class="mx-auto max-w-xl md:mx-0 md:max-w-none md:col-start-2 md:row-start-1">
+            <div
+              class="mx-auto max-w-xl md:col-start-2 md:row-start-1 md:mx-0 md:max-w-none"
+            >
               <p>
                 I was a bridesmaid at the first wedding I ever went to. As the
                 couple took to the floor for their first dance and the singer
@@ -220,20 +222,20 @@
               alt="Five-year-old Vivienne, marked ‘me’ on the photo, stands beside another bridesmaid in front of the bride."
               width="768"
               height="960"
-              class="rounded-xl max-w-[clamp(14rem,11.7143rem+4.7619vw,16rem)] w-full mx-auto md:col-start-1 md:row-start-1"
+              class="mx-auto w-full max-w-[clamp(14rem,11.7143rem+4.7619vw,16rem)] rounded-xl md:col-start-1 md:row-start-1"
             />
           </div>
 
           <div
-            class="my-8 grid grid-cols-1 gap-6 md:grid-cols-[1fr_16rem] md:my-14"
+            class="my-8 grid grid-cols-1 gap-6 md:my-14 md:grid-cols-[1fr_16rem]"
           >
             <div class="content-center">
               <h2
-                class="mb-6 text-center text-section-heading font-heading font-semibold text-burgundy"
+                class="mb-6 text-center font-heading text-section-heading font-semibold text-burgundy"
               >
                 When I’m not singing
               </h2>
-              <p class="max-w-xl mx-auto">
+              <p class="mx-auto max-w-xl">
                 I love pottering in my cottage garden or spending an afternoon
                 in the kitchen. I’m especially fond of making preserves. There’s
                 something satisfying about opening a jar in the middle of winter
@@ -247,26 +249,26 @@
               alt="Vivienne stirring berry jam in a copper pan, in her cottage kitchen."
               width="960"
               height="1200"
-              class="rounded-xl max-w-[clamp(14rem,11.7143rem+4.7619vw,16rem)] w-full mx-auto"
+              class="mx-auto w-full max-w-[clamp(14rem,11.7143rem+4.7619vw,16rem)] rounded-xl"
             />
           </div>
 
           <div
             aria-hidden="true"
-            class="flex items-center gap-2 max-w-32 mx-auto text-burgundy md:mb-8 md:max-w-56"
+            class="mx-auto flex max-w-32 items-center gap-2 text-burgundy md:mb-8 md:max-w-56"
           >
-            <span class="flex-1 h-px bg-current"></span>
-            <span class="w-2 h-2 shrink-0 bg-current rotate-45"></span>
-            <span class="flex-1 h-px bg-current"></span>
+            <span class="h-px flex-1 bg-current"></span>
+            <span class="h-2 w-2 shrink-0 rotate-45 bg-current"></span>
+            <span class="h-px flex-1 bg-current"></span>
           </div>
 
           <section>
             <h2
-              class="m-6 text-center text-section-heading font-heading font-semibold text-burgundy"
+              class="m-6 text-center font-heading text-section-heading font-semibold text-burgundy"
             >
               Bring me the songs you love
             </h2>
-            <div class="max-w-xl mx-auto">
+            <div class="mx-auto max-w-xl">
               <p>
                 If a song means something to you, you don’t have to make a case
                 for it. I’ll ask what you love about it. It could be a single
@@ -286,7 +288,7 @@
                 hear what you’re listening to as you put the day together.
               </p>
               <div
-                class="flex flex-col flex-wrap gap-4 my-8 items-start md:flex-row md:items-center"
+                class="my-8 flex flex-col flex-wrap items-start gap-4 md:flex-row md:items-center"
               >
                 <a href="contact.html" class="btn-primary"
                   >Enquire about your date</a
@@ -302,28 +304,28 @@
     </main>
 
     <footer>
-      <div class="py-8 md:pt-12 md:pb-6 bg-soft-black text-warm-ivory">
+      <div class="bg-soft-black py-8 text-warm-ivory md:pt-12 md:pb-6">
         <div
-          class="grid grid-cols-1 gap-4 md:grid-cols-3 text-center md:text-left lg:grid-cols-[2fr_1fr_2fr] max-w-7xl mx-auto px-4 md:px-8 md:items-center"
+          class="mx-auto grid max-w-7xl grid-cols-1 gap-4 px-4 text-center md:grid-cols-3 md:items-center md:px-8 md:text-left lg:grid-cols-[2fr_1fr_2fr]"
         >
           <div>
             <a
               href="index.html"
-              class="flex items-center justify-center md:justify-start gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-champagne focus-visible:outline-offset-2"
+              class="flex items-center justify-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne md:justify-start"
             >
               <span
                 aria-hidden="true"
-                class="block w-16 lg:w-20 aspect-square shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat"
+                class="block aspect-square w-16 shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat lg:w-20"
               ></span>
               <span
-                class="font-heading font-semibold text-champagne text-2xl lg:text-3xl"
+                class="font-heading text-2xl font-semibold text-champagne lg:text-3xl"
                 >Vivienne Hart</span
               >
             </a>
           </div>
 
           <nav aria-label="Footer navigation" class="text-center">
-            <h2 class="text-champagne font-semibold">Explore</h2>
+            <h2 class="font-semibold text-champagne">Explore</h2>
             <ul>
               <li>
                 <a
@@ -378,14 +380,14 @@
             <p>Surrey & South East England</p>
           </div>
         </div>
-        <div class="text-center mt-8 text-xs border-t border-champagne/30">
+        <div class="mt-8 border-t border-champagne/30 text-center text-xs">
           <p class="mt-6">
             © 2026
-            <span class="font-heading text-champagne text-sm"
+            <span class="font-heading text-sm text-champagne"
               >Vivienne Hart</span
             >
           </p>
-          <p class="pt-4 px-4">
+          <p class="px-4 pt-4">
             Fictional website created for portfolio demonstration purposes.
           </p>
         </div>
