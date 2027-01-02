@@ -115,3 +115,56 @@ if (heroAudio && mainPerformanceVideo) {
     heroAudio.pause();
   });
 }
+
+//Audio gallery elements
+
+const audioCard = document.querySelector("[data-audio-player]");
+const audioElementStatus = document.querySelector("#audio-element-status");
+
+if (audioCard) {
+  const playButton = audioCard.querySelector("button");
+  const audioElement = audioCard.querySelector("audio");
+  const playIcon = audioCard.querySelector("#play-icon");
+  const pauseIcon = audioCard.querySelector("#pause-icon");
+  
+  const audioLabel = audioCard.querySelector("[data-audio-label]");
+
+  function resetGalleryAudioButton() {
+    playIcon.classList.replace("opacity-0", "opacity-100");
+    pauseIcon.classList.replace("opacity-100", "opacity-0");
+    audioLabel.textContent = "Play Jazz & swing";
+  }
+
+  playButton.addEventListener("click", function () {
+    if (audioElement.paused) {
+      audioElement.play().catch(function (error) {
+        if (error.name === "AbortError") {
+          return;
+        }
+
+        console.error(error);
+        resetGalleryAudioButton();
+        audioElementStatus.textContent =
+          "Unable to play audio. Please try again.";
+      });
+    } else {
+      audioElement.pause();
+    }
+  });
+
+  audioElement.addEventListener("play", function () {
+    playIcon.classList.replace("opacity-100", "opacity-0");
+    pauseIcon.classList.replace("opacity-0", "opacity-100");
+    audioLabel.textContent = "Pause Jazz & swing";
+  });
+
+  audioElement.addEventListener("pause", resetGalleryAudioButton);
+  audioElement.addEventListener("ended", resetGalleryAudioButton);
+
+  audioElement.addEventListener("playing", function () {
+    audioElementStatus.textContent = "";
+  });
+
+  playButton.hidden = false;
+  audioElement.controls = false;
+}

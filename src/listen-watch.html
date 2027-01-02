@@ -203,7 +203,7 @@
               class="mx-auto w-full max-w-lg border-3 border-champagne bg-warm-ivory p-3 text-center"
             >
               <h3
-                class="mb-2 font-heading text-3xl font-semibold text-burgundy"
+                class="mb-3 font-heading text-3xl font-semibold text-burgundy"
               >
                 Jazz & swing
               </h3>
@@ -214,7 +214,7 @@
 
               <button
                 type="button"
-                class="group mx-auto mt-4 mb-3 flex cursor-pointer items-center gap-2 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-burgundy"
+                class="group mx-auto mt-4 mb-3 flex cursor-pointer flex-col items-center gap-2 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-burgundy"
                 hidden
               >
                 <span
@@ -222,15 +222,19 @@
                   class="audio-player-icon group-hover:bg-champagne/20 group-active:bg-champagne/30 motion-safe:transition-colors motion-safe:duration-150"
                 >
                   <span
+                    id="play-icon"
                     class="col-start-1 row-start-1 ps-1 opacity-100 motion-safe:transition-opacity motion-safe:duration-150"
                     >▶</span
                   >
                   <span
+                    id="pause-icon"
                     class="col-start-1 row-start-1 opacity-0 motion-safe:transition-opacity motion-safe:duration-150"
                     >Ⅱ</span
                   >
                 </span>
-                <span>Play Jazz & swing</span>
+                <span class="mt-2 text-base font-semibold" data-audio-label
+                  >Play Jazz & swing</span
+                >
               </button>
               <p
                 id="audio-element-status"
