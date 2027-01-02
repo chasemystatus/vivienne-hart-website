@@ -274,6 +274,9 @@
   .m-6 {
     margin: calc(var(--spacing) * 6);
   }
+  .mx-6 {
+    margin-inline: calc(var(--spacing) * 6);
+  }
   .mx-auto {
     margin-inline: auto;
   }
@@ -370,8 +373,8 @@
   .h-2 {
     height: calc(var(--spacing) * 2);
   }
-  .h-11 {
-    height: calc(var(--spacing) * 11);
+  .h-3 {
+    height: calc(var(--spacing) * 3);
   }
   .h-auto {
     height: auto;
@@ -388,14 +391,14 @@
   .w-2 {
     width: calc(var(--spacing) * 2);
   }
+  .w-3 {
+    width: calc(var(--spacing) * 3);
+  }
   .w-4 {
     width: calc(var(--spacing) * 4);
   }
   .w-6 {
     width: calc(var(--spacing) * 6);
-  }
-  .w-11 {
-    width: calc(var(--spacing) * 11);
   }
   .w-12 {
     width: calc(var(--spacing) * 12);
@@ -423,6 +426,9 @@
   }
   .max-w-3xl {
     max-width: var(--container-3xl);
+  }
+  .max-w-5xl {
+    max-width: var(--container-5xl);
   }
   .max-w-7xl {
     max-width: var(--container-7xl);
@@ -478,9 +484,6 @@
   .flex-wrap {
     flex-wrap: wrap;
   }
-  .place-items-center {
-    place-items: center;
-  }
   .content-center {
     align-content: center;
   }
@@ -529,8 +532,8 @@
   .gap-y-10 {
     row-gap: calc(var(--spacing) * 10);
   }
-  .rounded-full {
-    border-radius: calc(infinity * 1px);
+  .rounded-lg {
+    border-radius: var(--radius-lg);
   }
   .rounded-md {
     border-radius: var(--radius-md);
@@ -544,6 +547,10 @@
   .border-2 {
     border-style: var(--tw-border-style);
     border-width: 2px;
+  }
+  .border-3 {
+    border-style: var(--tw-border-style);
+    border-width: 3px;
   }
   .border-t {
     border-top-style: var(--tw-border-style);
@@ -660,6 +667,9 @@
   }
   .p-6 {
     padding: calc(var(--spacing) * 6);
+  }
+  .px-2 {
+    padding-inline: calc(var(--spacing) * 2);
   }
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
@@ -784,6 +794,9 @@
   }
   .text-balance {
     text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
   }
   .text-burgundy {
     color: var(--color-burgundy);
@@ -1482,6 +1495,19 @@
     &[aria-current="page"] {
       text-decoration-line: underline;
     }
+  }
+  .audio-player-icon {
+    display: grid;
+    height: calc(var(--spacing) * 11);
+    width: calc(var(--spacing) * 11);
+    place-items: center;
+    border-radius: calc(infinity * 1px);
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+    border-color: var(--color-champagne);
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-burgundy);
   }
 }
 @property --tw-border-style {

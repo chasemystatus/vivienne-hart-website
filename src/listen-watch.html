@@ -26,20 +26,20 @@
     <title>Listen & Watch | Vivienne Hart</title>
   </head>
 
-  <body class="min-h-dvh flex flex-col bg-warm-ivory font-body text-soft-black">
+  <body class="flex min-h-dvh flex-col bg-warm-ivory font-body text-soft-black">
     <a
       href="#main-content"
-      class="sr-only focus:not-sr-only bg-burgundy text-warm-ivory rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 focus:absolute focus:top-3 focus:left-3 focus:px-4! focus:py-2! focus:z-50"
+      class="sr-only rounded-sm bg-burgundy text-warm-ivory focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:px-4! focus:py-2! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
       >Skip to main content</a
     >
     <header>
       <div
-        class="px-4 py-3 lg:flex lg:gap-6 lg:justify-between lg:items-center max-w-7xl mx-auto"
+        class="mx-auto max-w-7xl px-4 py-3 lg:flex lg:items-center lg:justify-between lg:gap-6"
       >
-        <div class="flex justify-between items-center">
+        <div class="flex items-center justify-between">
           <a
             href="index.html"
-            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2"
+            class="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
           >
             <img
               src="images/vivienne-hart-logo.png"
@@ -48,7 +48,7 @@
               height="480"
               class="w-18 lg:w-22"
             /><span
-              class="font-heading font-semibold text-burgundy text-2xl sm:text-3xl lg:text-4xl"
+              class="font-heading text-2xl font-semibold text-burgundy sm:text-3xl lg:text-4xl"
               >Vivienne Hart</span
             >
           </a>
@@ -58,18 +58,18 @@
             aria-controls="primary-navigation"
             aria-expanded="false"
             aria-label="Main menu"
-            class="flex justify-center items-center min-w-11 min-h-11 rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2 lg:hidden group"
+            class="group flex min-h-11 min-w-11 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy lg:hidden"
             hidden
           >
-            <span class="flex flex-col gap-1 items-end"
+            <span class="flex flex-col items-end gap-1"
               ><span
-                class="w-6 h-0.5 bg-burgundy group-aria-expanded:rotate-45 group-aria-expanded:translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+                class="h-0.5 w-6 bg-burgundy group-aria-expanded:translate-y-1.5 group-aria-expanded:rotate-45 motion-safe:transition-transform motion-safe:duration-200"
               ></span
               ><span
-                class="w-4 h-0.5 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
+                class="h-0.5 w-4 bg-burgundy group-aria-expanded:opacity-0 motion-safe:transition-opacity motion-safe:duration-200"
               ></span
               ><span
-                class="w-6 h-0.5 bg-burgundy group-aria-expanded:-rotate-45 group-aria-expanded:-translate-y-1.5 motion-safe:transition-transform motion-safe:duration-200"
+                class="h-0.5 w-6 bg-burgundy group-aria-expanded:-translate-y-1.5 group-aria-expanded:-rotate-45 motion-safe:transition-transform motion-safe:duration-200"
               ></span
             ></span>
           </button>
@@ -78,10 +78,10 @@
         <nav
           id="primary-navigation"
           aria-label="Primary navigation"
-          class="mt-6 pt-4 border-t-2 lg:block lg:mt-0 lg:pt-0 lg:border-t-0 lg:relative lg:top-1 border-champagne"
+          class="mt-6 border-t-2 border-champagne pt-4 lg:relative lg:top-1 lg:mt-0 lg:block lg:border-t-0 lg:pt-0"
         >
           <ul
-            class="flex flex-col lg:flex-row lg:gap-4 lg:items-center text-burgundy text-center"
+            class="flex flex-col text-center text-burgundy lg:flex-row lg:items-center lg:gap-4"
           >
             <li>
               <a
@@ -122,7 +122,7 @@
             <li>
               <a
                 href="contact.html"
-                class="nav-link py-3 lg:py-2 lg:px-4 bg-burgundy text-warm-ivory font-medium focus-visible:outline-burgundy"
+                class="nav-link bg-burgundy py-3 font-medium text-warm-ivory focus-visible:outline-burgundy lg:px-4 lg:py-2"
                 >Contact</a
               >
             </li>
@@ -132,34 +132,181 @@
     </header>
 
     <main id="main-content" tabindex="-1" class="grow">
-      <h1 class="p-4 text-hero font-heading text-burgundy font-semibold">
-        Listen & Watch
-      </h1>
+      <section class="mx-auto text-center">
+        <div>
+          <h1
+            class="mt-6 mb-3 px-2 font-heading text-hero font-semibold text-burgundy"
+          >
+            Listen & Watch
+          </h1>
+          <p class="mx-auto max-w-3xl px-4 text-lg text-pretty">
+            Hear Vivienne sing, explore the different moods she can bring to a
+            celebration, and find a little inspiration for your own.
+          </p>
+        </div>
+
+        <div
+          aria-hidden="true"
+          class="mx-auto mt-6 flex w-32 items-center gap-2 text-champagne md:w-50"
+        >
+          <span class="h-px flex-1 bg-current"></span>
+          <span
+            class="h-2 w-2 shrink-0 rotate-45 border-2 border-solid bg-current/0"
+          ></span>
+          <span class="h-px flex-1 bg-current"></span>
+        </div>
+
+        <figure class="p-4 md:px-8">
+          <img
+            src="images/vivienne-piano-feature.webp"
+            alt="Vivienne seated at the piano, seen from the front."
+            width="2000"
+            height="1081"
+            class="mx-auto my-4 h-auto w-full max-w-5xl rounded-lg"
+          />
+          <figcaption class="mb-3">
+            <h2 class="mb-3 font-heading text-3xl font-semibold text-burgundy">
+              Third Last Song
+            </h2>
+            <p class="mx-auto max-w-3xl text-lg">
+              A slow dance, Vivienne at the piano, and a room that isn’t quite
+              ready for the evening to end.
+            </p>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="bg-burgundy py-8 text-lg text-warm-ivory md:py-12">
+        <div
+          aria-hidden="true"
+          class="mx-auto mb-6 flex items-center justify-center text-champagne"
+        >
+          <span
+            class="h-3 w-3 shrink-0 rotate-45 border-2 border-solid bg-current/0"
+          ></span>
+        </div>
+
+        <div class="px-4 text-center leading-relaxed md:px-8">
+          <h2 class="mb-4 font-heading text-section-heading">
+            Explore her sound
+          </h2>
+          <p>
+            From an intimate first dance to a room ready to celebrate, hear a
+            few different sides of Vivienne’s voice.
+          </p>
+        </div>
+
+        <div class="mx-auto max-w-5xl text-soft-black">
+          <ul class="mx-6 my-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <li
+              data-audio-player
+              class="mx-auto w-full max-w-lg border-3 border-champagne bg-warm-ivory p-3 text-center"
+            >
+              <h3
+                class="mb-2 font-heading text-3xl font-semibold text-burgundy"
+              >
+                Jazz & swing
+              </h3>
+              <p class="text-pretty">
+                Clinking glasses, a little mischief, and a rhythm that won’t sit
+                still.
+              </p>
+
+              <button
+                type="button"
+                class="group mx-auto mt-4 mb-3 flex cursor-pointer items-center gap-2 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-burgundy"
+                hidden
+              >
+                <span
+                  aria-hidden="true"
+                  class="audio-player-icon group-hover:bg-champagne/20 group-active:bg-champagne/30 motion-safe:transition-colors motion-safe:duration-150"
+                >
+                  <span
+                    class="col-start-1 row-start-1 ps-1 opacity-100 motion-safe:transition-opacity motion-safe:duration-150"
+                    >▶</span
+                  >
+                  <span
+                    class="col-start-1 row-start-1 opacity-0 motion-safe:transition-opacity motion-safe:duration-150"
+                    >Ⅱ</span
+                  >
+                </span>
+                <span>Play Jazz & swing</span>
+              </button>
+              <p
+                id="audio-element-status"
+                role="status"
+                class="text-sm text-burgundy"
+              ></p>
+
+              <audio
+                controls
+                preload="none"
+                src="audio/vivienne-jazz-swing.mp3"
+                class="w-full"
+              ></audio>
+            </li>
+            <li
+              class="mx-auto w-full max-w-lg border-3 border-champagne bg-warm-ivory p-3 text-center"
+            >
+              <h3
+                class="mb-2 font-heading text-3xl font-semibold text-burgundy"
+              >
+                Romantic ballads
+              </h3>
+              <p class="text-pretty">
+                For the dance where neither of you notices anyone else.
+              </p>
+            </li>
+            <li
+              class="mx-auto w-full max-w-lg border-3 border-champagne bg-warm-ivory p-3 text-center"
+            >
+              <h3
+                class="mb-2 font-heading text-3xl font-semibold text-burgundy"
+              >
+                Soul
+              </h3>
+              <p class="text-pretty">
+                Warmth, a little grit, and a vocal that means every word.
+              </p>
+            </li>
+            <li
+              class="mx-auto w-full max-w-lg border-3 border-champagne bg-warm-ivory p-3 text-center"
+            >
+              <h3
+                class="mb-2 font-heading text-3xl font-semibold text-burgundy"
+              >
+                Upbeat pop
+              </h3>
+              <p class="text-pretty">When ‘just one dance’ turns into three.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer>
-      <div class="py-8 md:pt-12 md:pb-6 bg-soft-black text-warm-ivory">
+      <div class="bg-soft-black py-8 text-warm-ivory md:pt-12 md:pb-6">
         <div
-          class="grid grid-cols-1 gap-4 md:grid-cols-3 text-center md:text-left lg:grid-cols-[2fr_1fr_2fr] max-w-7xl mx-auto px-4 md:px-8 md:items-center"
+          class="mx-auto grid max-w-7xl grid-cols-1 gap-4 px-4 text-center md:grid-cols-3 md:items-center md:px-8 md:text-left lg:grid-cols-[2fr_1fr_2fr]"
         >
           <div>
             <a
               href="index.html"
-              class="flex items-center justify-center md:justify-start gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-champagne focus-visible:outline-offset-2"
+              class="flex items-center justify-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne md:justify-start"
             >
               <span
                 aria-hidden="true"
-                class="block w-16 lg:w-20 aspect-square shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat"
+                class="block aspect-square w-16 shrink-0 bg-champagne mask-[url('./images/vivienne-hart-logo.png')] mask-contain mask-center mask-no-repeat lg:w-20"
               ></span>
               <span
-                class="font-heading font-semibold text-champagne text-2xl lg:text-3xl"
+                class="font-heading text-2xl font-semibold text-champagne lg:text-3xl"
                 >Vivienne Hart</span
               >
             </a>
           </div>
 
           <nav aria-label="Footer navigation" class="text-center">
-            <h2 class="text-champagne font-semibold">Explore</h2>
+            <h2 class="font-semibold text-champagne">Explore</h2>
             <ul>
               <li>
                 <a
@@ -214,14 +361,14 @@
             <p>Surrey & South East England</p>
           </div>
         </div>
-        <div class="text-center mt-8 text-xs border-t border-champagne/30">
+        <div class="mt-8 border-t border-champagne/30 text-center text-xs">
           <p class="mt-6">
             © 2026
-            <span class="font-heading text-champagne text-sm"
+            <span class="font-heading text-sm text-champagne"
               >Vivienne Hart</span
             >
           </p>
-          <p class="pt-4 px-4">
+          <p class="px-4 pt-4">
             Fictional website created for portfolio demonstration purposes.
           </p>
         </div>

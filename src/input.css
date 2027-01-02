@@ -16,15 +16,15 @@
 
 @layer components {
   .btn-primary {
-    @apply inline-flex bg-burgundy text-warm-ivory font-semibold rounded-md h-11 px-4 items-center  shadow-[0_4px_12px] shadow-burgundy/15 hover:shadow-[0_6px_16px] hover:shadow-burgundy/20 active:shadow-[0_1px_4px] active:shadow-burgundy/10 motion-safe:hover:-translate-y-px motion-safe:active:translate-y-px motion-safe:transition motion-safe:duration-150 focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2;
+    @apply inline-flex h-11 items-center rounded-md bg-burgundy px-4 font-semibold text-warm-ivory shadow-[0_4px_12px] shadow-burgundy/15 hover:shadow-[0_6px_16px] hover:shadow-burgundy/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy active:shadow-[0_1px_4px] active:shadow-burgundy/10 motion-safe:transition motion-safe:duration-150 motion-safe:hover:-translate-y-px motion-safe:active:translate-y-px;
   }
 
   .btn-secondary {
-    @apply inline-block px-3 sm:px-6 py-3 text-lg font-medium text-champagne border-champagne border hover:bg-champagne/10 hover:text-warm-ivory rounded-md motion-safe:hover:-translate-y-px active:bg-champagne/20 motion-safe:active:translate-y-px motion-safe:transition motion-safe:duration-150 focus-visible:outline-warm-ivory focus-visible:outline-2 focus-visible:outline-offset-2;
+    @apply inline-block rounded-md border border-champagne px-3 py-3 text-lg font-medium text-champagne hover:bg-champagne/10 hover:text-warm-ivory focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-warm-ivory active:bg-champagne/20 motion-safe:transition motion-safe:duration-150 motion-safe:hover:-translate-y-px motion-safe:active:translate-y-px sm:px-6;
   }
 
   .link-text {
-    @apply inline-block text-burgundy font-semibold rounded-sm focus-visible:outline-2 focus-visible:outline-burgundy focus-visible:outline-offset-2;
+    @apply inline-block rounded-sm font-semibold text-burgundy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy;
 
     & > span {
       @apply underline decoration-1 underline-offset-2 motion-safe:transition-[text-decoration-thickness] motion-safe:duration-100;
@@ -39,5 +39,9 @@
 
   .nav-link {
     @apply block rounded-sm hover:underline focus-visible:underline focus-visible:outline-2 focus-visible:outline-offset-2 aria-[current=page]:font-semibold aria-[current=page]:underline;
+  }
+
+  .audio-player-icon {
+    @apply grid h-11 w-11 place-items-center rounded-full border-2 border-champagne font-bold text-burgundy;
   }
 }
